@@ -6,6 +6,6 @@
 
 = PENDAHULUAN
 
-#include "1-1-deskripsi-core-isu.typ"
-#include "1-2-analisis-core-isu.typ"
-#include "1-3-gagasan-kreatif.typ"
+#include "1-1-latar-belakang.typ"
+#include "1-2-tujuan.typ"
+#include "1-3-ruang-lingkup.typ"

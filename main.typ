@@ -25,9 +25,6 @@
 // Memuat Berita Acara Pengesahan
 #include "src/beritaAcaraPengesahan.typ"
 
-// Memuat Abstrak Bahasa Indonesia
-#include "src/abstrak.typ"
-
 // Memuat Kata Pengantar
 #include "src/kataPengantar.typ"
 
@@ -43,10 +40,6 @@
 #include "src/daftarGambar.typ"
 #pagebreak(weak: true)
 
-// Memuat Daftar Lampiran (DITAMBAHKAN SETELAH DAFTAR TABEL)
-#include "src/daftarLampiran.typ"
-#pagebreak(weak: true)
-
 // --- TUBUH UTAMA (MAIN BODY) ---
 #show: setupMainBody
 
@@ -56,12 +49,10 @@
 
 #include "BAB 3/bab3.typ"
 
+#include "BAB 4/bab4.typ"
+
 
 
 
 
 #bibliography("references.bib", style: "laporan-aktualisasi.csl", title: "DAFTAR PUSTAKA")
-#pagebreak(weak: true)
-
-
-#include "Lampiran/Lampiran.typ"

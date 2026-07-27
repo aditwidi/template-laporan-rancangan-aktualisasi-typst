@@ -6,7 +6,7 @@
                konsistensi data seperti judul, nama peserta, dan tanggal pengumpulan.
 */
 
-#let coverTitle = "LAPORAN HASIL AKTUALISASI"
+#let coverTitle = "RANCANGAN AKTUALISASI"
 #let coverSubTitle = "NILAI-NILAI DASAR APARATUR SIPIL NEGARA"
 #let rancanganTitle = "JUDUL MERUPAKAN \"GAGASAN KREATIF\" YANG AKAN DILAKUKAN"
 #let nama = "Nama Peserta (tanpa gelar)"

@@ -1,5 +1,15 @@
 #import "metadata.typ": *
 
+#pagebreak()
+#set page(numbering: "i")
+#set page(footer: context [
+  #align(center)[
+    #line(length: 100%, stroke: 0.5pt)
+    #counter(page).display("i")
+  ]
+])
+#counter(page).update(1)
+
 = KATA PENGANTAR
 
 #set par(justify: true, leading: 0.85em, first-line-indent: (amount: 2em, all: true))
